@@ -1,0 +1,92 @@
+.realworld-map-coordinates.realworld-center {
+  gap: 10px;
+  padding: 14px;
+  background: var(--bg-panel-soft, #111216);
+  border: 1px solid var(--border-subtle, #1f2026);
+  border-radius: var(--radius-md, 10px);
+}
+.realworld-center-heading {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 3px;
+  color: var(--text-muted, #a1a1aa);
+}
+.realworld-center-heading h3 {
+  margin: 0;
+  color: var(--text-bright, #fff);
+  font: 600 12.5px var(--font, sans-serif);
+}
+.realworld-center .realworld-map-select { gap: 7px; }
+.realworld-center .realworld-map-select > span,
+.realworld-center-label {
+  color: var(--text-muted, #a1a1aa);
+  font: 500 11.5px var(--font, sans-serif);
+  text-transform: none;
+  letter-spacing: normal;
+}
+.realworld-center .realworld-map-select select {
+  height: 36px;
+  border-color: var(--border-input, #26272e);
+  border-radius: var(--radius-sm, 6px);
+  background: var(--bg-control, #16171b);
+  font: 500 12px var(--font, sans-serif);
+  outline: none;
+  color-scheme: dark;
+}
+.realworld-center-label { margin-bottom: -4px; }
+.realworld-center-field {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  min-height: 40px;
+  padding: 0 10px;
+  background: var(--bg-main, #07080a);
+  border: 1px solid var(--border-input, #26272e);
+  border-radius: var(--radius-sm, 6px);
+  transition: border-color .15s ease, box-shadow .15s ease;
+}
+.realworld-center-field > svg { flex: 0 0 auto; color: var(--text-dim, #8b8b94); }
+.realworld-center .realworld-center-field input {
+  appearance: none;
+  -webkit-appearance: none;
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  height: 38px;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  color: var(--text-main, #f4f4f5);
+  font: 500 12px var(--mono, monospace);
+  outline: none;
+  box-shadow: none;
+  user-select: text;
+}
+.realworld-center-field:focus-within,
+.realworld-center .realworld-map-select select:focus-visible {
+  border-color: rgba(59, 130, 246, .7);
+  box-shadow: 0 0 0 2px rgba(59, 130, 246, .6);
+}
+.realworld-center-field:focus-within > svg { color: var(--text-main, #f4f4f5); }
+.realworld-center .realworld-center-field input:focus-visible { outline: none; }
+.realworld-center-field.is-invalid { border-color: var(--danger, #ef4444); }
+.realworld-center-field.is-invalid:focus-within { box-shadow: 0 0 0 2px rgba(239,68,68,.45); }
+.realworld-center .realworld-center-hint { font-size: 11px; line-height: 1.5; color: var(--text-dim, #8b8b94); }
+/* Blue-outline primary: the action that commits the coordinates. */
+.realworld-center .realworld-center-apply {
+  height: 36px;
+  margin-top: 2px;
+  color: var(--text-bright, #fff);
+  background: transparent;
+  border-color: rgba(59, 130, 246, .55);
+  font-weight: 500;
+}
+.realworld-center .realworld-center-apply:hover:not(:disabled) { background: var(--bg-hover, #1c1d22); border-color: rgba(59, 130, 246, .8); color: var(--text-bright, #fff); }
+.realworld-center .realworld-center-apply:focus-visible { outline: 2px solid rgba(59, 130, 246, .6); outline-offset: 2px; }
+.realworld-center input:disabled,
+.realworld-center select:disabled,
+.realworld-center button:disabled { opacity: .5; cursor: default; }

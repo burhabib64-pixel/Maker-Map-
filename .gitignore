@@ -1,0 +1,88 @@
+# Dependencies
+node_modules/
+jspm_packages/
+
+# Package manager files
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Build outputs
+dist/
+build/
+out/
+.next/
+.nuxt/
+.output/
+.cache/
+.parcel-cache/
+.vite/
+
+# Generated QA, screenshot and perf-harness output stays local. The README
+# hero screenshot is the only versioned file under output/.
+output/*
+!output/playwright/
+output/playwright/*
+!output/playwright/landing-source-desktop.png
+!docs/images/
+!docs/images/*.png
+
+# Coverage
+coverage/
+.nyc_output/
+
+# Logs
+logs/
+*.log
+
+# Runtime data
+pids/
+*.pid
+*.seed
+*.pid.lock
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# TypeScript
+*.tsbuildinfo
+
+# Testing
+jest-cache/
+.playwright-cli/
+
+# Local QA and progress reports
+design-qa.md
+FIRST_BOOT_CORRECTION_REPORT.md
+progress.md
+
+# Temporary files
+tmp/
+temp/
+
+# Optional npm cache
+.npm/
+
+# Optional eslint cache
+.eslintcache
+.claude/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+.codex-remote-attachments
+.playwright-cli
